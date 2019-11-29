@@ -2,6 +2,10 @@
 
 `/gbbs input コマンドで予定の入力、/gbbs list で予定の確認ができます`
 
+## /gbbs id
+
+`各ユーザーのSlack ID`
+
 ## /gbbs list
 
 `来月の稼働予定は *${schedules[0]}* , 再来月の稼働予定は *${schedules[1]}* です。`
