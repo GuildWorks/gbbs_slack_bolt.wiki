@@ -24,6 +24,8 @@ signingSecretを読んでいるので、以上で認証情報の設定が完了�
 
 定期リクエストのためのエンドポイントの設定。
 
+https://github.com/GuildWorks/gbbs_slack_bolt/wiki/expressReceiver.js
+
 ## gbbsCommandの設定
 
 `app.command("/gbbs", gbbsCommand);`
