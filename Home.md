@@ -1,4 +1,3 @@
-# gbbs_slack_bolt
 GBBSのSlackコマンド部分制御サーバー。
 
 Slack製Node.js、Boltを使用している。
