@@ -11,4 +11,4 @@ newRelic https://synthetics.newrelic.com/
   res.sendStatus(200);
 });`
 
-レスポンスとして常に200を返し、コンソールに'waking'が表示される。
+レスポンスとして常に200を返し、コンソールに`waking`が表示される。
