@@ -8,3 +8,5 @@ Glitchは5分使用されていないとスリープしてしまうため、newR
   console.log("waking");
   res.sendStatus(200);
 });`
+
+レスポンスとして常に200を返し、コンソールに'waking'が表示される。
